@@ -1,0 +1,27 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Yahoo Finance quotes are for personal use: snapshots stay local, never versioned
+data/
+*.csv
+logs/
+build/
+build-*/
+
+# Local working notes, never versioned
+HANDOFF_*.md
+.coverage
+.coverage.*
+
+# the API contract's client check: its packages and the types it generates
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+frontend/playwright-report-demo/
+frontend/src/api/schema.d.ts
+api/client-check/schema.d.ts
+frontend/dist-demo/

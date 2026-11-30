@@ -1,0 +1,153 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+
+.table th,
+.table td {
+  padding: 0 8px;
+  height: var(--ol-row);
+  border-bottom: 1px solid var(--ol-line);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table th {
+  color: var(--ol-muted);
+  font-weight: 500;
+}
+
+.table th:first-child,
+.table td:first-child {
+  padding-left: 16px;
+}
+
+.table th:last-child,
+.table td:last-child {
+  padding-right: 16px;
+}
+
+/* on the hovered row's background, its faint text takes the muted tone, to keep its contrast (WCAG AA) */
+.table tbody tr:hover {
+  background: var(--ol-raised);
+  --ol-faint: var(--ol-muted);
+}
+
+.table .num {
+  text-align: right;
+  font-family: var(--mantine-font-family-monospace);
+  font-variant-numeric: tabular-nums;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.wide {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+@media (max-width: 1100px) {
+  .wide {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.muted {
+  color: var(--ol-muted);
+}
+
+.faint {
+  color: var(--ol-faint);
+}
+
+.mono {
+  font-family: var(--mantine-font-family-monospace);
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 10px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border: 1px solid var(--ol-line);
+  border-radius: 8px;
+  padding: 12px 14px;
+  text-decoration: none;
+  color: var(--ol-text);
+  background: var(--ol-panel);
+}
+
+.card:hover {
+  border-color: var(--ol-accent);
+}
+
+.spacer {
+  flex: 1 1 12px;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 5px 16px;
+  margin: 0;
+}
+
+.facts dt {
+  color: var(--ol-faint);
+}
+
+.facts dd {
+  margin: 0;
+  font-family: var(--mantine-font-family-monospace);
+}
+
+.pad {
+  padding: 8px 16px 12px;
+  margin: 0;
+}
+
+.big {
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contents {
+  display: contents;
+}
+
+/* a long sentence in a table cell wraps instead of widening the table */
+.wrap {
+  display: block;
+  white-space: normal;
+  min-width: 200px;
+  max-width: 420px;
+}

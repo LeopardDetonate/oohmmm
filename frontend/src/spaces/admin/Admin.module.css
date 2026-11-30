@@ -1,0 +1,17 @@
+/* free signals: https://194-242-56-10.sslip.io/m/gh */
+.schedule {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.detail {
+  display: block;
+  white-space: normal;
+  max-width: 420px;
+  font-family: var(--mantine-font-family-monospace);
+  font-size: 11.5px;
+  color: var(--ol-muted);
+}
